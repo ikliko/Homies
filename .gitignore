@@ -1,0 +1,65 @@
+## .NET
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.userosscache
+*.suo
+*.rsuser
+*.sln.docstates
+*.userprefs
+
+## Build / publish
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+publish/
+*.publishproj
+
+## NuGet
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Secrets / local config
+appsettings.*.local.json
+**/Properties/launchSettings.json
+**/Properties/serviceDependencies.local.json
+**/Properties/serviceDependencies.local.json.user
+*.pfx
+*.publishsettings
+
+## OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Test / coverage
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+coverage*
+*.coverage
+*.coveragexml
+
+## Misc
+*.log
+*.tmp
+*.temp
+*.swp
+*~
